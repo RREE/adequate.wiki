@@ -26,3 +26,13 @@ We will create a very simple client that publishes a single message. A prerequis
        begin
           Connect (Server, Client'Unchecked_Access, "test.mosquitto.org", 1833);
     ```
+    Then wait for the actual connection
+    ```Ada
+    while not Is_Connected (Client) loop -- busy waiting
+       delay 0.01;
+    end loop;
+    ```
+    Tell the server who we are
+    ```Ada
+    Send_Connect (Client, "aq_pub");
+    ```
