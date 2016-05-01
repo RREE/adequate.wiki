@@ -10,7 +10,7 @@ We will create a very simple client that publishes a single message. A prerequis
 ## Some sample code to realize the above steps
 
 ### 1. create a communication socket and connect to the MQTT broker 
-See the actual code in aq_pub.ads and mqtt_clients.ads. The declarations for the server, client and connections are a bit convoluted in the Components.
+See the actual code in `aq_pub.adb` and `mqtt_clients.ads`. The declarations for the server, client and connections are a bit convoluted in the Components. I will try to explain it in a separate page.
 
 ```Ada
        Factory   : aliased Connections_Factory;
@@ -57,7 +57,3 @@ Tell the server who we are
 ```Ada
     Send_Disconnect (Client);
 ```
-
-
-
-
