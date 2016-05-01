@@ -3,8 +3,8 @@
 We will create a very simple client that publishes a single message. A prerequisite knowledge is the broker's address and of course the topic and the actual message. The publishing consists of the following steps:
 
 1. create a communication socket and connect to the MQTT broker
-3. send the message
-4. disconnect from the broker
+2. send the message
+3. disconnect from the broker
 
 
 ### Some sample code to realize the above steps
@@ -36,3 +36,22 @@ We will create a very simple client that publishes a single message. A prerequis
     ```Ada
     Send_Connect (Client, "aq_pub");
     ```
+
+2. send the message
+
+    ```Ada
+    Send_Publish (Client,
+                  Topic   => "test/topic",
+                  Message => "42",
+                  Packet  => (At_Least_Once, 13); -- arbitrary packet identification number
+    ```
+
+3. close the connection
+
+    ```Ada
+    Send_Disconnect (Client);
+    ```
+
+
+
+
