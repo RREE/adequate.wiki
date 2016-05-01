@@ -48,7 +48,8 @@ Tell the server who we are
     Send_Publish (Client,
                   Topic   => "test/topic",
                   Message => "42",
-                  Packet  => (At_Least_Once, 13); -- arbitrary packet identification number
+                  Packet  => (At_Least_Once, 13)); 
+                  -- arbitrary packet identification number
 ```
 
 ### 3. close the connection
