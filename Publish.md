@@ -7,11 +7,12 @@ We will create a very simple client that publishes a single message. A prerequis
 3. disconnect from the broker
 
 
-### Some sample code to realize the above steps
+## Some sample code to realize the above steps
 
-1. create a communication socket and connect to the MQTT broker 
+### 1. create a communication socket and connect to the MQTT broker 
+See the actual code in aq_pub.ads and mqtt_clients.ads. The declarations for the server, client and connections are a bit convoluted in the Components.
 
-    ```Ada
+```Ada
        Factory   : aliased Connections_Factory;
        Server    : aliased Connections_Server (Factory'Access, 0);
        Reference : Handle;
@@ -25,32 +26,36 @@ We will create a very simple client that publishes a single message. A prerequis
           Client : MQTT_Client renames MQTT_Client (Ptr (Reference).all);
        begin
           Connect (Server, Client'Unchecked_Access, "test.mosquitto.org", 1833);
-    ```
-    Then wait for the actual connection
-    ```Ada
+```
+
+Then wait for the actual connection
+
+```Ada
     while not Is_Connected (Client) loop -- busy waiting
        delay 0.01;
     end loop;
-    ```
-    Tell the server who we are
-    ```Ada
+```
+
+Tell the server who we are
+
+```Ada
     Send_Connect (Client, "aq_pub");
-    ```
+```
 
-2. send the message
+### 2. send the message
 
-    ```Ada
+```Ada
     Send_Publish (Client,
                   Topic   => "test/topic",
                   Message => "42",
                   Packet  => (At_Least_Once, 13); -- arbitrary packet identification number
-    ```
+```
 
-3. close the connection
+### 3. close the connection
 
-    ```Ada
+```Ada
     Send_Disconnect (Client);
-    ```
+```
 
 
 
