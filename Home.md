@@ -6,14 +6,14 @@ Neiter the Components nor the MQTT protocol are easy to understand. The wiki pag
 
 The Adequate project consists of three programs
 
-1. aq_broker, a MQTT broker or MQTT server.
-2. aq_pub, a MQTT client for publishing single messages with a command line interface.
-3. aq_sub, a MQTT client for subscribing to a topic (including wildcards). It also only has a command line interface.
+1. [aq_broker](aq_broker), a MQTT broker or MQTT server.
+2. [aq_pub](aq_pub), a MQTT client for publishing single messages with a command line interface.
+3. [aq_sub](aq_sub), a MQTT client for subscribing to a topic (including wildcards). It also only has a command line interface.
 
 ## Introduction to MQTT
 MQTT stands for Message Queue Telemetry Transport. It is intended for communication in sensor networks on limited devices and in unsecure and unstable networks. The current buzzwords are IoT (Internet of Things) and M2M (machine to machine communication)
 
 Some interesting pages about MQTT
 * [Official standard](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html), I have seen worse documents. As a standardizing document it is quite readable.
-* [MQTT Essentials Part 2: Publish & Subscribe](http://www.hivemq.com/blog/mqtt-essentials-part2-publish-subscribe), This first and the following 9 articles explain very well the essential ideas and features of MQTT.
+* [MQTT Essentials](http://www.hivemq.com/blog/mqtt-essentials-part2-publish-subscribe), This first and the following 9 articles explain very well the essential ideas and features of MQTT.
 * [Wikipedia entry on MQTT](https://en.wikipedia.org/wiki/MQTT)
