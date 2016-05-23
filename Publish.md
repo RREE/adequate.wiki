@@ -2,14 +2,15 @@
 
 We will create a very simple client that publishes a single message. A prerequisite knowledge is the broker's address and of course the topic and the actual message. The publishing consists of the following steps:
 
-1. create a communication socket and connect to the MQTT broker
-2. send the message
-3. disconnect from the broker
+1. create a communication socket
+2. connect to the MQTT broker
+3. send the message
+4. disconnect from the broker
 
 
 ## Some sample code to realize the above steps
 
-### 1. create a communication socket and connect to the MQTT broker 
+### 1. create a communication socket
 See the actual code in `aq_pub.adb` and `mqtt_clients.ads`. The declarations for the server, client and connections are a bit convoluted in the Components. I will try to explain it in a separate page.
 
 ```Ada
@@ -36,13 +37,15 @@ Then wait for the actual connection
     end loop;
 ```
 
+### 2. connect to the MQTT broker 
+
 Tell the server who we are
 
 ```Ada
     Send_Connect (Client, "aq_pub");
 ```
 
-### 2. send the message
+### 3. send the message
 
 ```Ada
     Send_Publish (Client,
@@ -52,7 +55,7 @@ Tell the server who we are
                   -- arbitrary packet identification number
 ```
 
-### 3. close the connection
+### 4. close the connection
 
 ```Ada
     Send_Disconnect (Client);
