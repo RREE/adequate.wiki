@@ -18,7 +18,11 @@ Some interesting pages about MQTT
   2. [MQTT Essentials Part 2: Publish & Subscribe](http://www.hivemq.com/blog/mqtt-essentials-part2-publish-subscribe)
   3. [MQTT Essentials Part 3: Client, Broker and Connection Establishment](http://www.hivemq.com/blog/mqtt-essentials-part-3-client-broker-connection-establishment)
   4. [MQTT Essentials Part 4: MQTT Publish, Subscribe & Unsubscribe](http://www.hivemq.com/blog/mqtt-essentials-part-4-mqtt-publish-subscribe-unsubscribe)
-  5. 
+  5. [MQTT Essentials Part 5: MQTT Topics & Best Practices](http://www.hivemq.com/blog/mqtt-essentials-part-5-mqtt-topics-best-practices)
+  6. [MQTT Essentials Part 6: Quality of Service 0, 1 & 2](http://www.hivemq.com/blog/mqtt-essentials-part-6-mqtt-quality-of-service-levels)
+  7. [MQTT Essentials Part 7: Persistent Session and Queuing Messages](http://www.hivemq.com/blog/mqtt-essentials-part-7-persistent-session-queuing-messages)
+  8. [MQTT Essentials Part 8: Retained Messages](http://www.hivemq.com/blog/mqtt-essentials-part-8-retained-messages)
   9. [MQTT Essentials Part 9: Last Will and Testament](http://www.hivemq.com/mqtt-essentials-part-9-last-will-and-testament)
+  10. [MQTT Essentials Part 10: Keep Alive and Client Take-Over](http://www.hivemq.com/blog/mqtt-essentials-part-10-alive-client-take-over)
 * [Official standard](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html), I have seen worse documents. As a standardizing document it is quite readable.
 * [Wikipedia entry on MQTT](https://en.wikipedia.org/wiki/MQTT)
