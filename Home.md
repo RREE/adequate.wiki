@@ -14,6 +14,11 @@ The Adequate project consists of three programs
 MQTT stands for Message Queue Telemetry Transport. It is intended for communication in sensor networks on limited devices and in unsecure and unstable networks. The current buzzwords are IoT (Internet of Things) and M2M (machine to machine communication)
 
 Some interesting pages about MQTT
-* [Official standard](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html), I have seen worse documents. As a standardizing document it is quite readable.
 * [MQTT Essentials](http://www.hivemq.com/blog/mqtt-essentials-part2-publish-subscribe), This first and the following 9 articles explain very well the essential ideas and features of MQTT.
+  2. [MQTT Essentials Part 2: Publish & Subscribe](http://www.hivemq.com/blog/mqtt-essentials-part2-publish-subscribe)
+  3. [MQTT Essentials Part 3: Client, Broker and Connection Establishment](http://www.hivemq.com/blog/mqtt-essentials-part-3-client-broker-connection-establishment)
+  4. [MQTT Essentials Part 4: MQTT Publish, Subscribe & Unsubscribe](http://www.hivemq.com/blog/mqtt-essentials-part-4-mqtt-publish-subscribe-unsubscribe)
+  5. 
+  9. [MQTT Essentials Part 9: Last Will and Testament](http://www.hivemq.com/mqtt-essentials-part-9-last-will-and-testament)
+* [Official standard](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html), I have seen worse documents. As a standardizing document it is quite readable.
 * [Wikipedia entry on MQTT](https://en.wikipedia.org/wiki/MQTT)
