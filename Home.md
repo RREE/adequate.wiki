@@ -1,4 +1,4 @@
-# Welcome to the Adequate wiki!
+# Welcome to the Adequate Wiki!
 
 The Adequate project provides command line clients for the MQTT protocol. All the hard work is provided by Dmitry Kazakov's [Components](http://www.dmitry-kazakov.de/ada/components.htm). Among them is an implementation of the [MQTT protocol](http://www.dmitry-kazakov.de/ada/components.htm#MQTT).
 
@@ -14,7 +14,7 @@ The Adequate project consists of three programs
 MQTT stands for Message Queue Telemetry Transport. It is intended for communication in sensor networks on limited devices and in unsecure and unstable networks. The current buzzwords are IoT (Internet of Things) and M2M (machine to machine communication)
 
 Some interesting pages about MQTT
-* [MQTT Essentials](http://www.hivemq.com/blog/mqtt-essentials-part2-publish-subscribe), This first and the following 9 articles explain very well the essential ideas and features of MQTT.
+* [MQTT Essentials](http://www.hivemq.com/blog/mqtt-essentials-part2-publish-subscribe), These articles explain very well the essential ideas and features of MQTT.
   2. [MQTT Essentials Part 2: Publish & Subscribe](http://www.hivemq.com/blog/mqtt-essentials-part2-publish-subscribe)
   3. [MQTT Essentials Part 3: Client, Broker and Connection Establishment](http://www.hivemq.com/blog/mqtt-essentials-part-3-client-broker-connection-establishment)
   4. [MQTT Essentials Part 4: MQTT Publish, Subscribe & Unsubscribe](http://www.hivemq.com/blog/mqtt-essentials-part-4-mqtt-publish-subscribe-unsubscribe)
