@@ -10,6 +10,7 @@ The Adequate project consists of three programs
 2. [aq_pub](aq_pub), a MQTT client for publishing single messages with a command line interface.
 3. [aq_sub](aq_sub), a MQTT client for subscribing to a topic (including wildcards). It also only has a command line interface.
 4. [mqtt2rrd](mqtt2rrd), a MQTT client that subscribes to a number of topics and forwards all received messages to a round robin database for time series values
+5. [mqtt2influx](mqtt2influx), a MQTT client that subscribes to a number of topics and forwards all received messages to a InfluxDB database
 
 ## Introduction to MQTT
 MQTT stands for Message Queue Telemetry Transport. It is intended for communication in sensor networks on limited devices and in unsecure and unstable networks. The current buzzwords are IoT (Internet of Things) and M2M (machine to machine communication)
