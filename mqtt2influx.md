@@ -1,1 +1,1 @@
-.
+mqtt2influx is a utility daemon to store measurement values that arrive at a MQTT broker to a time series Influx database
